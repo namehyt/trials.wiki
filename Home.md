@@ -1,0 +1,3 @@
+Welcome to the trials wiki!
+
+it's nh's private zone! ahahaha...
